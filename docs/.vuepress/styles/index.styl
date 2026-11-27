@@ -129,3 +129,200 @@ body .vuepress-plugin-demo-block__wrapper
     width 100%
   h1
     max-width none
+
+.btshell-gallery
+  display grid
+  grid-template-columns repeat(2, minmax(0, 1fr))
+  gap 1rem
+  margin 1.5rem 0 2rem
+  img
+    display block
+    width 100%
+    height auto
+    margin 0
+    border 1px solid var(--borderColor)
+    border-radius 4px
+    cursor zoom-in
+  @media (max-width: 719px)
+    grid-template-columns 1fr
+
+.theme-container.btshell-home
+  --site-ink #163033
+  --site-muted #52676a
+  --site-accent #d8fa70
+  .page
+    padding-left 0 !important
+    padding-right 0 !important
+    > .theme-vdoing-wrapper
+      max-width none
+      padding 0
+  .content-wrapper, .theme-vdoing-content
+    max-width none
+    width 100%
+    padding 0
+  .content-wrapper > h1
+    display none
+  .site-hero
+    min-height 640px
+    display flex
+    align-items center
+    position relative
+    color #fff
+    background #132b2d url('/img/comm/btshell_CWcbTOzAJg.jpg') center 34% / cover no-repeat
+    overflow hidden
+    &::before
+      content ''
+      position absolute
+      inset 0
+      background linear-gradient(90deg, rgba(9, 29, 30, .96) 0%, rgba(9, 29, 30, .86) 37%, rgba(9, 29, 30, .13) 100%)
+  .site-hero-inner
+    position relative
+    width min(1140px, 100%)
+    margin auto
+    padding 6rem 2rem 5rem
+  .site-kicker
+    color #3c817d
+    font-size .72rem
+    font-weight 700
+    text-transform uppercase
+    margin 0 0 1.25rem
+  .site-hero .site-kicker
+    color var(--site-accent)
+  .site-hero h1
+    border 0
+    color #fff
+    font-size clamp(3.5rem, 7vw, 6.5rem)
+    line-height 1
+    margin 0 0 1.3rem
+    letter-spacing 0
+  .site-hero-copy
+    color #e5f2ee
+    font-size 1.25rem
+    line-height 1.85
+    max-width 28rem
+    margin 0
+  .site-hero-actions
+    display flex
+    flex-wrap wrap
+    gap .8rem
+    margin 2rem 0 1.5rem
+  .site-button
+    display inline-flex
+    align-items center
+    gap .65rem
+    padding .7rem 1.15rem
+    border 1px solid rgba(255,255,255,.48)
+    border-radius 4px
+    font-weight 600
+    text-decoration none !important
+    color #fff !important
+    &:hover
+      border-color var(--site-accent)
+  .site-button-primary
+    background var(--site-accent)
+    border-color var(--site-accent)
+    color #17302c !important
+    &:hover
+      background #fff
+      border-color #fff
+  .site-platforms
+    font-size .8rem
+    color #bfcecb
+    margin 0
+  .site-section
+    padding 5rem 2rem
+    background #fff
+    @media (min-width: 1220px)
+      padding-left calc((100% - 1140px) / 2)
+      padding-right calc((100% - 1140px) / 2)
+  .site-section h2
+    color var(--site-ink)
+    font-size clamp(1.65rem, 3vw, 2.45rem)
+    line-height 1.3
+    margin 0 0 .8rem
+    border 0
+  .site-section-heading > p:last-child,
+  .site-detail-copy > p:not(.site-kicker)
+    color var(--site-muted)
+    line-height 1.85
+    max-width 34rem
+  .site-feature-grid
+    display grid
+    grid-template-columns repeat(3, minmax(0, 1fr))
+    gap 1.8rem
+    margin-top 3rem
+  .site-feature
+    border-top 2px solid #21736d
+    padding 1.2rem 0
+    h3
+      color var(--site-ink)
+      margin .8rem 0
+      font-size 1.25rem
+    p
+      color var(--site-muted)
+      line-height 1.8
+      margin 0
+  .site-feature-number
+    color #21736d
+    font-size .72rem
+    font-weight 700
+  .site-section-detail
+    display grid
+    grid-template-columns minmax(0, 1fr) minmax(0, 1.3fr)
+    align-items center
+    gap 3rem
+    background #ecf3f0
+    img
+      display block
+      width 100%
+      border 1px solid #d1dcd9
+      border-radius 4px
+      box-shadow 0 16px 36px rgba(18, 52, 48, .11)
+  .site-text-link
+    color #176d68 !important
+    font-weight 700
+    text-decoration none !important
+  .site-section-links
+    display grid
+    grid-template-columns minmax(0, 1fr) minmax(0, 1.4fr)
+    gap 3rem
+  .site-link-list a
+    display flex
+    justify-content space-between
+    gap 1rem
+    padding 1.1rem 0
+    border-bottom 1px solid #dae5e1
+    text-decoration none !important
+    color var(--site-ink) !important
+    &:hover strong
+      color #176d68
+    span
+      color var(--site-muted)
+  .site-contact
+    padding 2rem
+    text-align center
+    color #d0e2dc
+    background #163033
+    a
+      color var(--site-accent)
+  @media (max-width: 719px)
+    .site-hero
+      min-height 420px
+      height calc(100vh - 12rem)
+      max-height 560px
+      align-items flex-end
+      background-position 32% center
+      &::before
+        background linear-gradient(0deg, rgba(9, 29, 30, .98) 0%, rgba(9, 29, 30, .8) 55%, rgba(9, 29, 30, .17) 100%)
+    .site-hero-inner
+      padding 6rem 1.4rem 3rem
+    .site-hero-copy
+      font-size 1rem
+    .site-section
+      padding 3.5rem 1.4rem
+    .site-feature-grid, .site-section-detail, .site-section-links
+      grid-template-columns 1fr
+      gap 1.2rem
+    .site-link-list a
+      flex-direction column
+      gap .2rem

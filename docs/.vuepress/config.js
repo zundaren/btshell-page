@@ -8,18 +8,19 @@ module.exports = {
   // theme: require.resolve('../../vdoing'), // 使用本地主题 (先将vdoing主题文件下载到本地：https://github.com/xugaoyi/vuepress-theme-vdoing)
 
   title: "BTSHELL",
-  description: '🚀一款简洁高效的ssh运维管理工具',
+  description: 'BTSHELL 桌面运维工作台：SSH 终端、SFTP 文件管理、容器日志与服务器巡检',
   // base: '/', // 默认'/'。如果你想将你的网站部署到如 https://foo.github.io/bar/，那么 base 应该被设置成 "/bar/",（否则页面将失去样式等文件）
   head: [ // 注入到页面<head> 中的标签，格式[tagName, { attrName: attrValue }, innerHTML?]
     ['link', { rel: 'icon', href: '/img/favicon.ico' }], //favicons，资源放在public文件夹
-    ['meta', { name: 'keywords', content: 'vuepress,theme,blog,vdoing' }],
-    ['meta', { name: 'theme-color', content: '#11a8cd' }], // 移动浏览器主题颜色
+    ['meta', { name: 'keywords', content: 'BTSHELL,SSH,SFTP,服务器巡检,Docker,终端' }],
+    ['meta', { name: 'theme-color', content: '#132b2d' }], // 移动浏览器主题颜色
   ],
 
   // 主题配置
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
+      { text: '指南', link: '/pages/616752/' },
       { text: '工具箱', link: '/toolbox/' },
       { text: 'Linux命令', link: '/linux-command/' },
     ],
